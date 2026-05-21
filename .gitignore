@@ -1,0 +1,20 @@
+ 
+# Build files
+build/
+dist/
+
+# Executables
+*.exe
+*.rar
+*.zip
+*.pkg
+
+# Laravel / Node
+/vendor
+/node_modules
+.env
+/storage/*.key
+
+# Firebase / Google credentials
+*.json
+firebase-adminsdk-*.json

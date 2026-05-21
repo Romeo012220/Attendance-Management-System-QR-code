@@ -1,0 +1,3 @@
+pyinstaller --onefile --windowed main.py
+make as desktop app online
+
